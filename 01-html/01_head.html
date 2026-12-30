@@ -1,0 +1,56 @@
+<!-- 해당 문서는 HTML5로 구성되어 있다는 문구 -->
+<!DOCTYPE html>
+
+<!-- html 시작 태그, lang : 검색엔진이나 브라우저에서 사용할 언어를 알려주는 속성-->
+<html lang="ko">
+
+<!-- head : 화면 컨텐츠 외 문서에서 필요한 다양한 정보를 포함하는 영역 -->
+<head>
+    <!-- charset : 문자열 인코딩을 알리는 속성, UTF-8 표준적 -->
+    <meta charset="UTF-8">
+
+    <!-- viewport : 해상도 최적화 옵션, 없을 경우 모바일 해상도에서 불편함을 느낌-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- application-name : 해당 페이지의 이름을 명시하는 속성, 검색엔진(시멘틱웹)에서만 필요함 -->
+    <meta name="application-name" content="my web page">
+
+    <!-- 검색엔진에 노출될 키워드 -->
+    <meta name="keywords" content="html, css, javascript">
+
+    <!-- description : 검색결과에 노출될 페이지 설명 -->
+    <meta name="description" content="HTML 수업 예제">
+
+    <!-- author : 페이지 작성자 -->
+    <meta name="author" content="codeit">
+
+    <!-- title : 상단 탭에 노출될 제목-->
+    <title>★★ Title ★★</title>
+
+    <!-- head에 css style을 선언하는 방법-->
+    <style>
+        /* css 영역*/
+        h1 {background-color: coral;}
+    </style>
+
+    <!-- css 외부 링크, rel : 문서와의 관계, href : 파일 경로-->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- favicon : 탭에 표시되는 아이콘, type : 파일 형식-->
+    <link rel="icon" href="resources/image/iconsample.PNG" type="image/png">
+
+    <!-- javascript 로드하는 방법-->
+    <script src="main.js"></script>
+    <!-- javascript 직접 선언하는 방법, src가 있으면 내부 코드는 실행되지 않는다!-->
+    <script>
+        // javascript 영역!
+        // alert('테스트 alert!');
+    </script>
+    
+</head>
+<!-- body : 실제 사용자 컨텐츠(element)가 들어가는 영역! -->
+<body>
+    <h1>Hello HTML World!</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque eveniet modi voluptas totam? Ab culpa adipisci optio ducimus sint perspiciatis incidunt esse maxime, perferendis, voluptatem veniam placeat assumenda, officiis voluptatibus!</p>
+</body>
+</html>
